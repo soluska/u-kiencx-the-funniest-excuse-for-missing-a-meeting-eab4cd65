@@ -6,6 +6,8 @@
 
 Entry for the make.fun bounty "The Funniest Excuse for Missing a Meeting". The program writes a single excuse line from an employee who counted everyone else walking in, confirmed quorum, and went back to work.
 
+The humour is bureaucratic rather than fantastical: no traffic, no dog, no broken alarm, just a headcount performed with total sincerity at the meeting-room door. Declaring quorum turns a forgotten meeting into a small act of governance, and walking back to the desk is the quiet punchline a boss can actually hear without the story collapsing.
+
 ## Run
 
 ```bash

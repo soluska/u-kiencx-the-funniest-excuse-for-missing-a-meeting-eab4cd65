@@ -4,6 +4,13 @@
 Writes exactly one line of text to /output/entry.txt: a single English
 sentence of at most 20 words that an employee could actually say to
 their boss after completely forgetting an important meeting.
+
+The joke is quorum arithmetic as an alibi: the speaker did show up,
+counted heads at the door like a returning officer, declared the
+meeting legally constituted without them, and returned to their desk
+with the clean conscience of a minor constitutional process. It is
+sayable in one breath, needs no props, and the punchline lands on
+the calm return to work rather than on the absence itself.
 """
 
 import os
